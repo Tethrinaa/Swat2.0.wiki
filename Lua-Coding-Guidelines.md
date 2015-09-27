@@ -1,5 +1,3 @@
-# Lua Coding Guidelines
-
 This page will describe the coding guidelines we'd like to enforce in the SWAT project. If writing Lua scripts, please follow these conventions as closely as you can.  
   
 This is a good resource overall, but it is a bit ambiguous so use the specific definitions defined here over what is mentioned on this page. Otherwise follow the standard Lua Style Guide.  
@@ -12,6 +10,7 @@ This is a good resource overall, but it is a bit ambiguous so use the specific d
 * Variables should be `camelCasedLikeThis`
 * Boolean variables should begin with a prefix like `isActive` or `hasEntered`
 * Acronyms that are 3 characters or more should only capitalize the first character (if not the first character of the variable). ex: `xmlProcessorForUrl`
+* Global variables should be labeled with a prefix g. Ex: `gMaxRadCount`
 
 ## Functions
 
@@ -29,6 +28,7 @@ This is a good resource overall, but it is a bit ambiguous so use the specific d
 * Use the `:` operator for method declarations and method calling.
 * Add comments to the top of all non trivial methods and to the class itself.
 * Use new() for the constructor name. Instantiate objects with `var = SomeClass:new(arg1, arg2)`
+* Member variables should be prefixed with a m. Ex: `mCount`
 
 ## Indentation
 
