@@ -2,7 +2,7 @@
 
 This page will describe the coding guidelines we'd like to enforce in the SWAT project. If writing Lua scripts, please follow these conventions as closely as you can.  
   
-This is a good resource overall, but it is a bit ambiguous so use the specific definitions defined here.  
+This is a good resource overall, but it is a bit ambiguous so use the specific definitions defined here over what is mentioned on this page. Otherwise follow the standard Lua Style Guide.  
 [http://lua-users.org/wiki/LuaStyleGuide](http://lua-users.org/wiki/LuaStyleGuide)
 
 ## Variables
