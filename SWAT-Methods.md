@@ -1,8 +1,8 @@
-(All inclusive)
-Tyler: InitGlobals -> RedUmbrellaNukePeriodic
-EK: Trig_SurvivalTime_Actions -> InitTrig_UmbForceField
-Caz: Trig_NemesisBattery_Actions -> InitTrig_ProwlerMotionSensorDeath
-Adam: Trig_EspionageHold_Conditions -> Rest
+(All inclusive)  
+Tyler: InitGlobals -> RedUmbrellaNukePeriodic  
+EK: Trig_SurvivalTime_Actions -> InitTrig_UmbForceField  
+Caz: Trig_NemesisBattery_Actions -> InitTrig_ProwlerMotionSensorDeath  
+Adam: Trig_EspionageHold_Conditions -> Rest  
 
 
 
