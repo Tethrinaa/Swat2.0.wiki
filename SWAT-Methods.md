@@ -8,168 +8,204 @@ Adam: Trig_EspionageHold_Conditions -> Rest
 
 ###### `function InitGlobals takes nothing returns nothing`
 
-
+Huge method that initializes everything
 
 ###### `function InitSounds takes nothing returns nothing`
 
+Creates a variety of sound effects. Initialized at game started
+
+###### `function CreateAllItems takes nothing returns nothing`
+
+Only does:
+` call CreateItem( 'I01M', -842.7, -1945.2 )`
 
 
 ###### `function CreateUnitsForPlayer9 takes nothing returns nothing`
 
+Creates units for "Player 9". Not entirely sure but I think these are dummy units used for various abilities and item effects
 
 
 ###### `function CreateUnitsForPlayer10 takes nothing returns nothing`
 
+This method makes just two units:
+`set gg_unit_Ulic_0013 = CreateUnit( p, 'Ulic', -23.7, 18.0, 352.485 )`
+`set gg_unit_Udre_0014 = CreateUnit( p, 'Udre', 61.2, 42.8, 119.020 )`
+
+These seem to be `udg_RadDmgCiv` and `udb_RadDmgHero` respectively.
 
 
 ###### `function CreateNeutralPassiveBuildings takes nothing returns nothing`
 
+Creates neutral passive buildings and sets resources to 1?
 
 
 ###### `function CreateNeutralPassive takes nothing returns nothing`
 
+Creates neutral units. Think this creates scientist and stuff
 
 
 ###### `function CreatePlayerBuildings takes nothing returns nothing`
 
+Does nothing
 
 
 ###### `function CreatePlayerUnits takes nothing returns nothing`
 
+Simply calls CreateUnitsForPlayer9 and CreateUnitsForPlayer10
 
 
 ###### `function CreateAllUnits takes nothing returns nothing`
 
+Simply calls the other 4 create methods (neutral and player)
 
 
 ###### `function CreateRegions takes nothing returns nothing`
 
+Sets all of the regions used in the game
 
 
 ###### `function RedMsg takes player oP, string s1 returns nothing`
 
+Displays text on a specific player's screen
 
 
 ###### `function RedMsgAll takes string s1 returns nothing`
 
+Displays text on all players screens
 
 
 ###### `function RedMsgNPC takes unit oUnit, string s1 returns nothing`
 
+Displays text above the specified unit
 
 
 ###### `function RedMsgPubPer takes string s1, player oP, string s2 returns nothing`
 
+No idea but this method never seems to be called. Messages every player and displays text to the team. Then displays a message, s2 to just player oP
 
 
 ###### `function RedNotifyInvFull takes player oP returns nothing`
+
+Sends a message to player oP: "Inventory is full." and plays a sound, gg_snd_InvFull.
+
+
+### GENERAL
 
 
 
 ###### `function H2I takes handle h returns integer`
 
+Converts handle h to integer. Convenience for older H2I method in wc3.
 
 
 ###### `function H2S takes handle h returns string`
 
+Converts handle h to integer then to string.
 
 
 ###### `function B2S takes boolean b returns string`
 
+Boolean to string
 
 
 ###### `function RedCompareStrings takes string a, string b, integer length returns boolean`
-
+Returns true if a.substring(0, length) == b.substring(0, length) [Ignores case]
 
 
 ###### `function RedWait takes real duration returns nothing`
-
+Waits for `duration` seconds (more efficient but less accurate than RedShortWait)
 
 
 ###### `function RedShortWait takes real duration returns nothing`
-
+Waits for `duration` seconds
 
 
 ###### `function RedIsHuman takes player oP returns boolean`
-
+Returns true if player `oP` is controlled by a human player
 
 
 ###### `function RedIsPlaying takes player oP returns boolean`
-
+Returns true if player `oP` is currently playing (can be a bot or player)
 
 
 ###### `function Round takes real n returns integer`
-
+Returns `n` rounded to the nearest integer
 
 
 ###### `function RedDiv takes integer i, integer j returns integer`
-
+Performs i / j and discards any remainder
+`return (( i - ModuloInteger( i, j )) / j )`
 
 
 ###### `function RedFixAngle takes real nAngle returns real`
-
+Returns `nAngle` as a number in range 0.0 <= `nAngle` < 360
 
 
 ###### `function RedDistanceBetweenXY takes real xA, real yA, real xB, real yB returns real`
+Returns euclidean distance of (`xA`, `xB`) and (`yA`, `yB`)
 
 
 
 ###### `function RedDistanceBetweenPoints takes location oLoc1, location oLoc2 returns real`
+Returns distance between the two locations (and removes the locations)
 
 
 
 ###### `function RedDistanceExceded takes location locA, location locB, real distance returns boolean`
+Returns true if the distance between the two passed locations exceeds `distance`
 
 
 
 ###### `function RedDistanceExcededXY takes real xA, real yA, real xB, real yB, real distance returns boolean`
+Returns true if the distance between the two passed (`xA`, `xB`) and (`yA`, `yB`) exceeds `distance`
 
 
 
 ###### `function RedDistanceInBetweenXY takes real xA, real yA, real xB, real yB, real nMin, real nMax returns boolean`
-
+Returns true if the distance between the two passed (`xA`, `xB`) and (`yA`, `yB`) is between `nMin` and `nMax` (not inclusive)
 
 
 ###### `function RedAngleBetweenPoints takes location oLoc1, location oLoc2 returns real`
-
+Returns angle between `oLoc1` and `oLoc2` and removes locations
 
 
 ###### `function RedAngleWithinArc takes real nTest, real nAngle, real nSlop returns boolean`
-
+Returns true if `nAngle` is within the range (`nTest` - `nSlop`) < `nAngle` < (`nTest` + `nSlop`)
 
 
 ###### `function RedWithinArc takes location oSrc, location oTest, real nAngle, real nSlop returns boolean`
-
+Returns true if `nAngle` is within the range ((angle of `oTest` and `oSrc`) - `nSlop`) < `nAngle` < (((angle of `oTest` and `oSrc`) + `nSlop`)
 
 
 ###### `function RedSetUnitOwner takes unit oUnit, player oP, boolean bColor returns nothing`
-
+Sets `oUnit` to player `oP` and changes colors if `bColor` == true
 
 
 ###### `function RedGetOwningPlayer takes unit oUnit returns player`
-
+Returns player who owns `unit`
 
 
 ###### `function RedUnitFacingUnit takes unit oUnit, unit oTarget returns boolean`
-
+Returns true if `oUnit` is facing `oTarget`'s location (within 120 degrees)
 
 
 ###### `function RedGlow takes integer iP returns effect`
-
+Adds glow effect to unit based on player, `iP`, actual color. (So if iP is for Blue player, this adds a blue glow)
 
 
 ###### `function RedUnitDamagePointFilter takes nothing returns boolean`
+Returns true if the "GetFilterUnit()" is not a UNIT_TYPE_SAPPER, does not have the abilities 'Aloc' and 'Avul', and is alive
+This function is used to filter out some units when selecting from a group. This seems to be used to filter out units that are SAPPERS (his dummy damage units), or are invulnerable/dead
+
+
+###### `function RedUnitDamagePoint takes unit whichUnit, real delay, real radius, real x, real y, real amount, boolean attack, boolean ranged, attacktype attackType, damagetype damageType, weapontype weaponType returns nothing`
+Waits for `delay` seconds, then  deals `amount` damage to all units within `radius` of (`x`, `y`). Damage source is `whichUnit`.
 
 
 
-###### `function RedUnitDamagePoint takes unit whichUnit, real delay, real radius, real x, real y, real amount, boolean attack, boolean ranged, attacktype
-attackType, damagetype damageType, weapontype weaponType returns nothing`
-
-
-
-###### `function RedUnitDamagePointGroup takes unit whichUnit, real delay, real radius, real x, real y, real amount, boolean attack, boolean ranged, attacktype
-attackType, damagetype damageType, weapontype weaponType returns group`
-
+###### `function RedUnitDamagePointGroup takes unit whichUnit, real delay, real radius, real x, real y, real amount, boolean attack, boolean ranged, attacktype attackType, damagetype damageType, weapontype weaponType returns group`
+Waits for `delay` seconds, then  deals `amount` damage to all units within `radius` of (`x`, `y`). Damage source is `whichUnit`.
+This is the same as RedUnitDamagePoint except this one returns the group of units damaged.
 
 
 ###### `function RedSortRankLeaders takes nothing returns boolean`
