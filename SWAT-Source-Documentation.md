@@ -107,7 +107,9 @@ I000 = Inactive Solar Batteries
 
 ##Global variables, and their purpose
 'udg_nDifficulty' A difficulty modifier used when updating many different aspects of difficulty.  The LOWER the number, the more it raises difficulty when modifying stuff.
+
 'udg_SuperRad' The unit entity for the super rad, if one is created.
+
 'udg_SuperRadCount' The extra radiation the SuperRad contributes.
 
 ##Wc3 quirks
