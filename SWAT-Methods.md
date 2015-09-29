@@ -1867,27 +1867,31 @@ nNormalTransparency, real nFadedTransparency returns nothing`
 
 
 ###### `function Trig_SurvivalTime_Actions takes nothing returns nothing`
+Every half-day (morning, night) it increments the udg_Survival variable and increases the game difficulty
 
+This occurs @ 6AM and 6PM
 
 
 ###### `function InitTrig_SurvivalTime takes nothing returns nothing`
-
+This initializes and creates the tigger.  Associates gg_trg_SurvivalTime with function Trig_SurvivalTime_Actions
 
 
 ###### `function Trig_SurvivalDay_Actions takes nothing returns nothing`
-
+Determines if they have beaten survival or not.  If so, displays victory message.   Otherwise displays current day.
 
 
 ###### `function InitTrig_SurvivalDay takes nothing returns nothing`
+Enables and creates function Trig_SurvivalDay_Actions.  Associates gg_trg_SurvivalDay with function Trig_SurvivalDay_Actions
 
+Triggered at just after midnight and right before 8AM
 
 
 ###### `function RedSuperRadSize takes nothing returns nothing`
-
+If the Super Rad exits, increase the contribution to radiation, and scales the rad size based on that contribution.
 
 
 ###### `function Trig_DiffTime_Actions takes nothing returns nothing`
-
+Increases difficulty due to time
 
 
 ###### `function InitTrig_DiffTime takes nothing returns nothing`
