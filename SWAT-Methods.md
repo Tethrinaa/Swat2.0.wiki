@@ -4795,7 +4795,7 @@ Increases difficulty due to time
 
 
 ###### `function Trig_EspionageHold_Conditions takes nothing returns boolean`
-
+Issues "Hold position" Command
 
 
 ###### `function Trig_EspionageHold_Actions takes nothing returns nothing`
