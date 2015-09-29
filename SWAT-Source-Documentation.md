@@ -112,5 +112,13 @@ I000 = Inactive Solar Batteries
 
 'udg_SuperRadCount' The extra radiation the SuperRad contributes.
 
+'udg_HeroSpecs'  Always takes parameters of this form [ iP*udg_Specs+n ] > n-1
+  When n = 1, it is checking for power armor
+When n = 1, it is checking for power armor
+When n = 1, it is checking for power armor
+When n = 1, it is checking for power armor
+When n = 1, it is checking for power armor
+
+
 ##Wc3 quirks
 Any references to time is based on military time.
