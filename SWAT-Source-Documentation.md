@@ -2,7 +2,7 @@ This is our custom documentation of the [SWAT Source Code](https://dl.dropboxuse
 
 A collection of notes about the old map files
 
-## List of methods in the 2007 map
+## List of methods in the 2007 map and new map
 
 
 ###### `function InitGlobals takes nothing returns nothing`
@@ -104,3 +104,11 @@ Sends a message to player oP: "Inventory is full." and plays a sound, gg_snd_Inv
 
 I00B = Active Solar Batteries
 I000 = Inactive Solar Batteries
+
+##Global variables, and their purpose
+'udg_nDifficulty' A difficulty modifier used when updating many different aspects of difficulty.  The LOWER the number, the more it raises difficulty when modifying stuff.
+'udg_SuperRad' The unit entity for the super rad, if one is created.
+'udg_SuperRadCount' The extra radiation the SuperRad contributes.
+
+##Wc3 quirks
+Any references to time is based on military time.
