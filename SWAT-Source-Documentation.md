@@ -112,8 +112,8 @@ I000 = Inactive Solar Batteries
 
 'udg_SuperRadCount' The extra radiation the SuperRad contributes.
 
-'udg_HeroSpecs'  Mostly takes parameters of this form [ iP*udg_Specs+n ]
-[ iP*udg_Specs+1 ], it is checking for power armor | [ iP*udg_Specs+2 ], it is checking for energy cells | [ iP*udg_Specs+3 ], it is checking for cybernetics | [ iP*udg_Specs+4], it is checking for triage | [ iP*udg_Specs+5 ], it is checking for chemistry | [ iP*udg_Specs+6 ], it is checking for leadership | [ iP*udg_Specs+7 ], it is checking for robotics | [ iP*udg_Specs+8 ], it is checking for espionage... n = 0 is for weaponry
+>'udg_HeroSpecs'  Mostly takes parameters of this form [ iP*udg_Specs+n ]
+>[ iP*udg_Specs+1 ], it is checking for power armor | [ iP*udg_Specs+2 ], it is checking for energy cells | [      >iP*udg_Specs+3 ], it is checking for cybernetics | [ iP*udg_Specs+4], it is checking for triage | [ >iP*udg_Specs+5    ], it is checking for chemistry | [ iP*udg_Specs+6 ], it is checking for leadership | [ >iP*udg_Specs+7 ], it is checking for robotics | [ iP*udg_Specs+8 ], it is checking for espionage... n = 0 is for >weaponry
 
 
 ##Wc3 quirks
