@@ -1887,7 +1887,7 @@ Triggered at just after midnight and right before 8AM
 
 
 ###### `function RedSuperRadSize takes nothing returns nothing`
-If the Super Rad exits, increase the contribution to radiation, and scales the rad size based on that contribution.
+If the Super Rad exists, increase the contribution to radiation, and scales the rad size based on that contribution.
 
 
 ###### `function Trig_DiffTime_Actions takes nothing returns nothing`
