@@ -3,7 +3,7 @@ This is our custom documentation of the [SWAT Source Code](https://dl.dropboxuse
 ## List of methods
 
 
-### function InitGlobals takes nothing returns nothing
+###### `function InitGlobals takes nothing returns nothing`
 
 Huge method that initializes everything
 
