@@ -117,5 +117,7 @@ I000 = Inactive Solar Batteries
 
 'udg_RXB' Stands for Rank XP Bonus.  Set to 7500 at map initialization.
 
+'udg_Difficulty'  = 0 (Survival) = 1 (Insane, Nightmare, Extinction) = 2 (Hard) = 3 (Normal)
+
 ##Wc3 quirks
 Any references to time is based on military time.
