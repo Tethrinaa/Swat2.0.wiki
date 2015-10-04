@@ -4799,19 +4799,19 @@ Issues "Hold position" Command
 
 
 ###### `function Trig_EspionageHold_Actions takes nothing returns nothing`
-
+Defines how Espinage works, whether its on sniper or someone else.  Hold position twice to activate
 
 
 ###### `function InitTrig_EspionageHold takes nothing returns nothing`
-
+Initializes previous function
 
 
 ###### `function RedEspionageEngage takes unit oHero, boolean bAuto returns nothing`
-
+Gives messages about how espionage works to lpayers based on their rank (higher ranks don't get the same messages)
 
 
 ###### `function Trig_EspionageAtk_Conditions takes nothing returns boolean`
-
+Sets GetIssuedOrderId() to an espionage attack order
 
 
 ###### `function Trig_EspionageAtk_Actions takes nothing returns nothing`
@@ -4824,7 +4824,7 @@ Issues "Hold position" Command
 
 ###### `function Trig_Sprint_Conditions takes nothing returns boolean`
 
-
+Sets GetSpellAbilityId() == 'A05D'
 
 ###### `function Trig_Sprint_Actions takes nothing returns nothing`
 
