@@ -4815,7 +4815,7 @@ Sets GetIssuedOrderId() to an espionage attack order
 
 
 ###### `function Trig_EspionageAtk_Actions takes nothing returns nothing`
-
+calls RedEspionageEngage
 
 
 ###### `function InitTrig_EspionageAtk takes nothing returns nothing`
@@ -4828,7 +4828,7 @@ Sets GetSpellAbilityId() == 'A05D'
 
 ###### `function Trig_Sprint_Actions takes nothing returns nothing`
 
-
+Illustrated how sprint works, with cooldowns in hex? and included trait info
 
 ###### `function InitTrig_Sprint takes nothing returns nothing`
 
@@ -7364,6 +7364,5 @@ nothing`
 
 
 ###### `function config takes nothing returns nothing`
-
 
 
