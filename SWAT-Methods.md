@@ -3306,99 +3306,98 @@ Increases difficulty due to time
 
 
 
-###### `function Trig_NemesisBattery_Actions takes nothing returns nothing`
+Nemesis gains 500 mana and heals himself based on his status `function Trig_NemesisBattery_Actions takes nothing returns nothing`
 
 
 
-###### `function InitTrig_NemesisBattery takes nothing returns nothing`
+Counter for how many time Nemesis uses battery  `function InitTrig_NemesisBattery takes nothing returns nothing`
 
 
 
-###### `function NemesisTaunt takes integer i returns nothing`
+Nemesis prints a taunt based on status `function NemesisTaunt takes integer i returns nothing`
 
 
 
-###### `function NemesisTauntPersonal takes unit oHero, integer i returns nothing`
+Nemesis calls out a personal name of a player `function NemesisTauntPersonal takes unit oHero, integer i returns nothing`
 
 
 
-###### `function Trig_NemesisDies_Actions takes nothing returns nothing`
+Check victory conditions on Nemesis death `function Trig_NemesisDies_Actions takes nothing returns nothing`
 
 
 
-###### `function InitTrig_NemesisDies takes nothing returns nothing`
+Count how many times Trig_NemesisDies_Actions is called `function InitTrig_NemesisDies takes nothing returns nothing`
 
 
 
-###### `function DegradeNemesisHeal takes real ratio returns nothing`
+Take the variable that determines of much Nemesis heals and lower it. `function DegradeNemesisHeal takes real ratio returns nothing`
 
 
 
-###### `function Trig_NemesisHeal_Conditions takes nothing returns boolean`
+determines Nemesis Heal Level `function Trig_NemesisHeal_Conditions takes nothing returns boolean`
 
 
 
-###### `function Trig_NemesisHeal_Actions takes nothing returns nothing`
+Perfom Nemesis Heal `function Trig_NemesisHeal_Actions takes nothing returns nothing`
 
 
+Count how many times Nemesis heals himself `function InitTrig_NemesisHeal takes nothing returns nothing`
 
-###### `function InitTrig_NemesisHeal takes nothing returns nothing`
 
 
+determines Nemesis rocket Level   `function Trig_NemesisRocket_Conditions takes nothing returns boolean`
 
-###### `function Trig_NemesisRocket_Conditions takes nothing returns boolean`
 
 
+Perfom Nemesis Rocket Spell `function Trig_NemesisRocket_Actions takes nothing returns nothing`
 
-###### `function Trig_NemesisRocket_Actions takes nothing returns nothing`
 
 
+Count how many times Nemesis Heals himself `function InitTrig_NemesisRocket takes nothing returns nothing`
 
-###### `function InitTrig_NemesisRocket takes nothing returns nothing`
 
 
+if there are robots in the game give NEmesis anti-robot Empwave `function Trig_NemesisEmpWave_Conditions takes nothing returns boolean`
 
-###### `function Trig_NemesisEmpWave_Conditions takes nothing returns boolean`
 
 
+Perform empwave `function Trig_NemesisEmpWave_Actions takes nothing returns nothing`
 
-###### `function Trig_NemesisEmpWave_Actions takes nothing returns nothing`
 
 
+Count how many time emp wave is used `function InitTrig_NemesisEmpWave takes nothing returns nothing`
 
-###### `function InitTrig_NemesisEmpWave takes nothing returns nothing`
 
 
+Determine the level of Nemesis Stomp `function Trig_NemesisStomp_Conditions takes nothing returns boolean`
 
-###### `function Trig_NemesisStomp_Conditions takes nothing returns boolean`
 
 
+Have Nemesis Perform Stomp  `function Trig_NemesisStomp_Actions takes nothing returns nothing`
 
-###### `function Trig_NemesisStomp_Actions takes nothing returns nothing`
 
 
+Count how many time Nemesis performs Stomp `function InitTrig_NemesisStomp takes nothing returns nothing`
 
-###### `function InitTrig_NemesisStomp takes nothing returns nothing`
 
 
+Determine the level of EnergyBeam `function Trig_NemesisEnergyBeam_Conditions takes nothing returns boolean`
 
-###### `function Trig_NemesisEnergyBeam_Conditions takes nothing returns boolean`
 
 
+Have Nemesis Perform Energy Beam `function Trig_NemesisEnergyBeam_Actions takes nothing returns nothing`
 
-###### `function Trig_NemesisEnergyBeam_Actions takes nothing returns nothing`
 
 
+Count how many time Nemesis performs Energy Beam `function InitTrig_NemesisEnergyBeam takes nothing returns nothing`
 
-###### `function InitTrig_NemesisEnergyBeam takes nothing returns nothing`
 
 
+On Nemesis droid death spawn spider mines based on values `function Trig_NemesisDroidDies_Actions takes nothing returns nothing`
 
-###### `function Trig_NemesisDroidDies_Actions takes nothing returns nothing`
 
 
-
-###### `function InitTrig_NemesisDroidDies takes nothing returns nothing`
+Count how many times Nemesis droid died `function InitTrig_NemesisDroidDies takes nothing returns nothing`
 
 
 
