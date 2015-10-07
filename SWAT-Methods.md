@@ -3425,27 +3425,27 @@ determine if a hero has the item I02A `function Trig_ForceField_Capacitor takes 
 
 
 
-###### `function Trig_ForceField_TurnOff takes integer iP, boolean bNanites, boolean bAlive returns nothing`
+Turn off the Force Field `function Trig_ForceField_TurnOff takes integer iP, boolean bNanites, boolean bAlive returns nothing`
 
 
 
-###### `function Trig_NemesisAntiFF_Actions takes nothing returns nothing`
+additions actions occur during Nemesis turning off ForceField `function Trig_NemesisAntiFF_Actions takes nothing returns nothing`
 
 
 
-###### `function InitTrig_NemesisAntiFF takes nothing returns nothing`
+count how many times Nemesis turns of Force Field`function InitTrig_NemesisAntiFF takes nothing returns nothing`
 
 
 
-###### `function RedReturnHeroOrDogToKill takes nothing returns unit`
+Nemesis determines which hero it targets on return `function RedReturnHeroOrDogToKill takes nothing returns unit`
 
 
 
-###### `function Trig_NemesisNewTarget_Actions takes nothing returns nothing`
+Set variables for Nemesis hero return `function Trig_NemesisNewTarget_Actions takes nothing returns nothing`
 
 
 
-###### `function InitTrig_NemesisNewTarget takes nothing returns nothing`
+Count how many times Nemesis returns`function InitTrig_NemesisNewTarget takes nothing returns nothing`
 
 
 
