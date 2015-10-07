@@ -3449,39 +3449,45 @@ Count how many times Nemesis returns`function InitTrig_NemesisNewTarget takes no
 
 
 
-###### `function Trig_Nemesis_HeroNearby takes integer iRange returns boolean`
+no one in the nuke so enable him to nuke again on next cycle `function Trig_Nemesis_HeroNearby takes integer iRange returns boolean`
 
 
 
-###### `function RedNemesisCycleTime takes nothing returns real //returns 3-6`
+If there are less than 6 players make cycle through nem phases faster
+`function RedNemesisCycleTime takes nothing returns real //returns 3-6`
 
 
 
-###### `function Trig_NemesisNuke_Actions takes nothing returns nothing`
+no one in the nuke so enable him to nuke again on next cycle /make nemesis leave/ other steps regarding nemesis nuke process
+ `function Trig_NemesisNuke_Actions takes nothing returns nothing`
 
 
 
-###### `function InitTrig_NemesisNuke takes nothing returns nothing`
+Count how many time Trig_NemesisNuke_Actions is called `function InitTrig_NemesisNuke takes nothing returns nothing`
 
 
 
-###### `function Trig_NemesisPersonal_Actions takes nothing returns nothing`
+Nemesis does a lot of things calls a lot of triggers `function Trig_NemesisPersonal_Actions takes nothing returns nothing`
 
 
 
-###### `function InitTrig_NemesisPersonal takes nothing returns nothing`
+Count how many times Trig_NemesisPersonal_Actions is called`function InitTrig_NemesisPersonal takes nothing returns nothing`
 
 
 
-###### `function Trig_NemesisEnterGraveyard_Conditions takes nothing returns boolean`
+add condition for Entergraveyard action should be called `function Trig_NemesisEnterGraveyard_Conditions takes nothing returns boolean`
+
+
+call SetLightningColor(fx, 1, 0, 1, 1)
+    call UnitRemoveAbility(udg_Nemesis, 'Avul')
+    call SetUnitVertexColor(udg_Nemesis, 225, 225, 225, 255)
+    call TriggerSleepAction(udg_xWait*0.5)
+    call DestroyLightning(fx)
+`function Trig_NemesisEnterGraveyard_Actions takes nothing returns nothing`
 
 
 
-###### `function Trig_NemesisEnterGraveyard_Actions takes nothing returns nothing`
-
-
-
-###### `function InitTrig_NemesisEnterGraveyard takes nothing returns nothing`
+Count how man `function InitTrig_NemesisEnterGraveyard takes nothing returns nothing`
 
 
 
