@@ -3400,20 +3400,20 @@ On Nemesis droid death spawn spider mines based on values `function Trig_Nemesis
 Count how many times Nemesis droid died `function InitTrig_NemesisDroidDies takes nothing returns nothing`
 
 
-
-###### `function Trig_NemesisDroidBirth_Conditions takes nothing returns boolean`
-
-
-
-###### `function Trig_NemesisDroidBirth_Actions takes nothing returns nothing`
+ `function Trig_NemesisDroidBirth_Conditions takes nothing returns boolean`
+  return GetUnitTypeId(GetSummonedUnit()) == 'O011'
 
 
 
-###### `function InitTrig_NemesisDroidBirth takes nothing returns nothing`
+spawn nem droid run droid skills ###### `function Trig_NemesisDroidBirth_Actions takes nothing returns nothing`
 
 
 
-###### `function Trig_ForceField_Capacitor takes unit oHero returns integer`
+Count how many times nemesis droid spawns `function InitTrig_NemesisDroidBirth takes nothing returns nothing`
+
+
+
+determine if a hero has the item I02A `function Trig_ForceField_Capacitor takes unit oHero returns integer`
 
 
 
