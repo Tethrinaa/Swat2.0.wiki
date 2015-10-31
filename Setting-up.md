@@ -11,7 +11,9 @@ Use this page to get the tools set up:
 ## Clone the repo
 
 `cd where/you/want/to/develop/in`  
-`git clone https://github.com/Tethrinaa/Swat2.0.git Swat2.0` // Clone the repo into it
+`git clone https://github.com/Tethrinaa/Swat2.0.git Swat2.0` // Clone the repo into it  
+`cd Swat2.0`// Move into it
+`git checkout develop`// Get on the develop branch
 
 ## Link the repo files into the dota 2 client
 
